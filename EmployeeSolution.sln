@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeSolution", "EmployeeSolution\EmployeeSolution.csproj", "{AF4A312B-20D7-4F09-A5B3-70E8AFE263C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Employee", "Employee\Employee.csproj", "{83060DBE-4DE4-4556-8203-7B0D5765020A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Roles", "Roles\Roles.csproj", "{F2727037-9FB0-4460-B705-F7A8D8510346}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF4A312B-20D7-4F09-A5B3-70E8AFE263C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF4A312B-20D7-4F09-A5B3-70E8AFE263C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF4A312B-20D7-4F09-A5B3-70E8AFE263C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF4A312B-20D7-4F09-A5B3-70E8AFE263C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83060DBE-4DE4-4556-8203-7B0D5765020A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83060DBE-4DE4-4556-8203-7B0D5765020A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83060DBE-4DE4-4556-8203-7B0D5765020A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83060DBE-4DE4-4556-8203-7B0D5765020A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2727037-9FB0-4460-B705-F7A8D8510346}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2727037-9FB0-4460-B705-F7A8D8510346}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2727037-9FB0-4460-B705-F7A8D8510346}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2727037-9FB0-4460-B705-F7A8D8510346}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4CF6B0A8-9A28-40E2-99D5-A6B7BEDC2B0C}
+	EndGlobalSection
+EndGlobal
