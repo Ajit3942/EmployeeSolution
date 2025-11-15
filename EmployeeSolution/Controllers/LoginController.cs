@@ -29,7 +29,7 @@ namespace EmployeeSolution.Controllers
                     return BadRequest(new { Message = "Email and password are required." });
 
                 var employee = _employeeBAL.LoginEmployee(request.Email, request.Password);
-                // EmployeeBAL clears the Password before returning on success.
+                
                 var result = new
                 {
                     employee.EmployeeId,
