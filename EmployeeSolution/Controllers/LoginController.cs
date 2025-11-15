@@ -37,7 +37,7 @@ namespace EmployeeSolution.Controllers
                     employee.Email,
                     employee.Department,
                     employee.Salary,
-                    employee.RoleId
+                    employee.RoleId 
                 };
 
                 return Ok(result);
